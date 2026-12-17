@@ -1,0 +1,2 @@
+# kmnnew
+kompetisi bos
